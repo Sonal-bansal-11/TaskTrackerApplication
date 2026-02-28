@@ -1,20 +1,21 @@
 # =========================
-# Angular / Node.js
-# =========================
-node_modules/
-dist/
-.angular/
-
-# =========================
 # .NET / Visual Studio
 # =========================
+.vs/
 bin/
 obj/
-.vs/
 *.user
 *.suo
 appsettings.Development.json
 
-# OS generated files
+# =========================
+# Angular / Node.js
+# =========================
+node_modules/
+.angular/
+dist/
+.vscode/
+
+# OS files
 .DS_Store
 Thumbs.db
